@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estoque</title>
+  <link rel="stylesheet" href="estoque.css">
+</head>
+<body>
+  <header>
+    <a href="../Cadastro-Produto/cad-produto.html">Produtos</a>
+    <a href="../Estoque/estoque.html">Estoque</a>
+    <a href="../Cadastro-Cliente/cad-cliente.html">Clientes</a>
+    <a href="../Cadastro-Fornecedor/cad-fornecedor.html">Fornecedor</a>
+    <a href="../Validar Compra/validarcompra.html">Validação Compra</a>
+  </header>
+  <h1>Produtos em Estoque</h1>
+
+  <input type="text" id="filtroNome" placeholder="Pesquisar produto">
+
+<table>
+  <thead>
+  <tr>
+    <th>Código</th>
+    <th>Produto</th>
+    <th>Fornecedor</th>
+    <th>Preço</th>
+    <th>Quantidade em Estoque</th>
+    <th>Ações</th>
+  </tr>
+</thead>
+    <tbody id="tabelaEstoque"></tbody>
+  </table>
+  <script src="estoque.js"></script>
+</body>
+</html>

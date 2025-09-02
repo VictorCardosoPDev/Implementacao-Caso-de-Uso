@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cadastro de Fornecedores</title>
+    <link rel="stylesheet" href="cad-fornecedor.css">
+</head>
+<body>
+    <header>
+        <a href="../Cadastro-Produto/cad-produto.html">Produtos</a>
+        <a href="../Estoque/estoque.html">Estoque</a>
+        <a href="../Cadastro-Cliente/cad-cliente.html">Clientes</a>
+        <a href="../Cadastro-Fornecedor/cad-fornecedor.html">Fornecedor</a>
+        <a href="../Validar Compra/validarcompra.html">Validação Compra</a>
+    </header>
+    <div class="card">
+        <h1>Cadastro de Fornecedor</h1>
+        <p class="subtitle">Preencha os dados do fornecedor:</p>
+        <form>
+            <label for="nomeFornecedor">Nome</label>
+            <input type="text" id="nomeFornecedor" name="nomeFornecedor" required>
+
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" required>
+
+            <label for="emailFornecedor">Email</label>
+            <input type="email" id="emailFornecedor" name="emailFornecedor" required>
+
+            <label for="cnpj">CNPJ</label>
+            <input type="text" id="cnpj" name="cnpj" required>
+
+            <label for="enderecoFornecedor">Endereço</label>
+            <textarea id="enderecoFornecedor" name="enderecoFornecedor" rows="3" required></textarea>
+
+            <button type="submit">Cadastrar Fornecedor</button>
+        </form>
+    </div>
+      <a href="../Clientes/clientes.html">Lista de fornecedores</a>
+    <script src="cad-fornecedor.js"></script>
+</body>
+</html>

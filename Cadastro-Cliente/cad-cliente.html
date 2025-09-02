@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cadastro de Clientes</title>
+    <link rel="stylesheet" href="cad-cliente.css">
+</head>
+<body>
+    <header>
+        <a href="../Cadastro-Produto/cad-produto.html">Produtos</a>
+        <a href="../Estoque/estoque.html">Estoque</a>
+        <a href="../Cadastro-Cliente/cad-cliente.html">Clientes</a>
+        <a href="../Cadastro-Fornecedor/cad-fornecedor.html">Fornecedor</a>
+        <a href="../Validar Compra/validarcompra.html">Validação Compra</a>
+    </header>
+    <div class="card">
+        <div class="title">
+            <span class="dot"></span>
+            <h1>Cadastro de Clientes</h1>
+        </div>
+        <p class="subtitle">Preencha os dados abaixo:</p>
+        <form>
+            <div class="row two">
+                <div>
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+            </div>
+            <div class="row two">
+                <div>
+                    <label for="cpf">CPF</label>
+                    <input type="text" id="cpf" name="cpf" required>
+                </div>
+                <div>
+                    <label for="rg">RG</label>
+                    <input type="text" id="rg" name="rg" required>
+                </div>
+            </div>
+            <div class="row">
+                <div>
+                    <label for="endereco">Endereço</label>
+                    <textarea id="endereco" name="endereco" rows="3" required></textarea>
+                </div>
+            </div>
+            <button type="submit">Cadastrar</button>
+        </form>
+    </div>
+    <script src="cad-cliente.js"></script>
+    <a href="../Clientes/clientes.html" class="btn-lista-clientes">Ver Clientes</a>
+</body>
+</html>

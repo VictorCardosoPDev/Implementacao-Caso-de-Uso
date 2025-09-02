@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cadastro de Produtos</title>
+  <link rel="stylesheet" href="cad-produto.css">
+</head>
+<body>
+  <header>
+    <a href="../Estoque/estoque.html">Estoque</a>
+    <a href="../Cadastro-Cliente/cad-cliente.html">Clientes</a>
+    <a href="../Cadastro-Fornecedor/cad-fornecedor.html">Fornecedor</a>
+    <a href="../Validar Compra/validarcompra.html">Validação Compra</a>
+  </header>
+
+  <div class="card">
+    <h1>Cadastro de Produto</h1>
+    <p class="subtitle">Preencha os dados do produto:</p>
+    <form id="formProduto">
+      <label for="codigo">Código</label>
+      <input type="text" id="codigo" name="codigo" required>
+
+      <label for="nomeProduto">Nome do Produto</label>
+      <input type="text" id="nomeProduto" name="nomeProduto" required>
+
+      <label for="preco">Preço</label>
+      <input type="number" step="0.01" id="preco" name="preco" required>
+
+      <label for="fornecedor">Fornecedor</label>
+      <input type="text" id="fornecedor" name="fornecedor" required>
+      
+      <label for="qtn">Qtn</label>
+      <input type="number" id="qtn" name="qtn" required>
+
+      <button type="submit">Cadastrar Produto</button>
+    </form>
+  </div>
+
+  <script src="cad-produto.js"></script>
+</body>
+</html>
